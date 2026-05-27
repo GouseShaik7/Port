@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Gouse Shaik | Product & Business Analyst</title>
+    <meta name="description" content="Portfolio of Mohammed Gouse Shaik, a tech-fluent Product & Business Analyst bridging software engineering, database design, and business strategy.">
+    <!-- Google Fonts: Plus Jakarta Sans for headings, Inter for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for modern icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+    
+    <!-- Background grid decoration -->
+    <div class="grid-decor"></div>
+    <div class="glow-decor-1"></div>
+    <div class="glow-decor-2"></div>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <a href="#home" class="logo editorial-logo" aria-label="MG Editorial Logo">
+                    <span class="letter-m">M</span>
+                    <span class="logo-divider"></span>
+                    <span class="letter-g">G</span>
+                </a>
+                
+                <div class="nav-controls">
+                    <ul class="nav-menu" id="nav-menu">
+                        <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                        <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                        <li class="nav-item"><a href="#sandbox" class="nav-link">Sandbox</a></li>
+                        <li class="nav-item"><a href="#projects" class="nav-link">Product Cases</a></li>
+                        <li class="nav-item"><a href="#timeline" class="nav-link">Timeline</a></li>
+                        <li class="nav-item"><a href="#achievements" class="nav-link">Achievements</a></li>
+                        <li class="nav-item"><a href="#contact" class="nav-link contact-btn">Let's Talk</a></li>
+                    </ul>
+
+                    <!-- Theme Toggle Button -->
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle visual theme">
+                        <i class="fa-solid fa-moon moon-icon"></i>
+                        <i class="fa-solid fa-sun sun-icon"></i>
+                    </button>
+
+                    <!-- Mobile Menu Hamburger -->
+                    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span>Tech-Fluent Analyst</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Bridging the Gap Between <span class="gradient-text">Complex Systems</span> & <span class="gradient-text-alt">Business Strategy</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Hi, I'm <strong>Mohammed Gouse Shaik</strong>. Utilizing my software engineering background, I translate deep data architecture, user workflows, and relational insights into high-impact product roadmaps.
+                    </p>
+
+                    <!-- Strategic Intro Card: Separated and placed naturally in the left flow -->
+                    <div class="visual-card code-card glass flow-card">
+                        <div class="card-header">
+                            <div class="card-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="card-title">product_strategy.json</span>
+                        </div>
+                        <div class="card-body code-font">
+                            <p class="code-line"><span class="code-key">"role"</span>: <span class="code-val">"Product & Business Analyst"</span>,</p>
+                            <p class="code-line"><span class="code-key">"skills"</span>: [<span class="code-val">"SQL"</span>, <span class="code-val">"Roadmaps"</span>, <span class="code-val">"PRD"</span>],</p>
+                            <p class="code-line"><span class="code-key">"focus"</span>: <span class="code-val">"Optimizing Business ROI"</span></p>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#sandbox" class="btn btn-primary">Try Product Sandbox <i class="fa-solid fa-gamepad"></i></a>
+                        <a href="#projects" class="btn btn-secondary">Explore Portfolio <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <span class="stat-num">SQL+</span>
+                            <span class="stat-label">Relational Mastery</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num">Agile</span>
+                            <span class="stat-label">Product Delivery</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num">Tech</span>
+                            <span class="stat-label">B.Tech Engineering</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual-alt">
+                    <!-- Circular Radar Scanning Avatar: Separated, pristine, and centered -->
+                    <div class="profile-scanner">
+                        <span class="scan-ring ring-1"></span>
+                        <span class="scan-ring ring-2"></span>
+                        <div class="profile-circle glass">
+                            <img src="images/hero.jpg" alt="Mohammed Gouse Shaik" class="avatar-photo" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400';">
+                            <div class="avatar-border"></div>
+                        </div>
+                        <div class="metric-badge glass">
+                            <i class="fa-solid fa-chart-simple badge-icon"></i>
+                            <span>METRIC-DRIVEN</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">The Tech-Fluent Analyst Edge</h2>
+                    <p class="section-subtitle">Why having an engineer's brain makes me a superior Product & Business Analyst.</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-narrative">
+                        <p class="narrative-p">
+                            As a Software Engineering graduate, I understand what lives beneath the hood of modern applications. I don't just ask for features; I understand system constraints, backend service logic, and database indexing.
+                        </p>
+                        <p class="narrative-p">
+                            This unique hybrid foundation enables me to craft bulletproof **Product Requirement Documents (PRDs)** that developers respect. I write complex **SQL queries** to run ad-hoc business intelligence, model complex database schemas, and map out complete **user journeys** without leaving technical feasibility out of the equation.
+                        </p>
+                        <div class="narrative-highlights">
+                            <div class="highlight-item">
+                                <div class="highlight-icon"><i class="fa-solid fa-database"></i></div>
+                                <div>
+                                    <h4>Data-Driven Decisions</h4>
+                                    <p>I pull and analyze my own database metrics using SQL rather than waiting for dev teams.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon"><i class="fa-solid fa-comments"></i></div>
+                                <div>
+                                    <h4>Frictionless Communication</h4>
+                                    <p>Translating business objectives into structural REST API constraints or database fields for engineering.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-skills glass">
+                        <h3 class="skills-title">Competency Dashboard</h3>
+                        <div class="skills-tabs">
+                            <button class="tab-btn active" data-tab="strategy">Strategy & UX</button>
+                            <button class="tab-btn" data-tab="tech">Technical & Data</button>
+                            <button class="tab-btn" data-tab="leadership">Leadership</button>
+                        </div>
+                        
+                        <div class="tab-content" id="strategy-tab">
+                            <div class="skills-list">
+                                <div class="skill-bar-item">
+                                    <div class="skill-info"><span>Product Roadmapping</span><span>90%</span></div>
+                                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%"></div></div>
+                                </div>
+                                <div class="skill-bar-item">
+                                    <div class="skill-info"><span>Requirements Gathering (PRD)</span><span>95%</span></div>
+                                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 95%"></div></div>
+                                </div>
+                                <div class="skill-bar-item">
+                                    <div class="skill-info"><span>Market & Competitor Analysis</span><span>85%</span></div>
+                                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%"></div></div>
+                                </div>
+                                <div class="skill-bar-item">
+                                    <div class="skill-info"><span>User Flow Mapping & Wireframing</span><span>80%</span></div>
+                                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 80%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-content hidden" id="tech-tab">
+                            <div class="skills-list">
+                                <div class="skill-bar-item">
+                                    <div class="skill-info"><span>SQL Queries & Data Modeling (MySQL/Postgre)</span><span>95%</span></div>
+                                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 95%"></div></div>
+                                </div>
+                                <div class="skill-bar-item">
+                                    <div class="skill-info"><span>System Architecture & APIs</span><span>85%</span></div>
+                                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%"></div></div>
+                                </div>
+                                <div class="skill-bar-item">
+                                    <div class="skill-info"><span>Java, JS, Spring Boot Integration</span><span>80%</span></div>
+                                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 80%"></div></div>
+                                </div>
+                                <div class="skill-bar-item">
+                                    <div class="skill-info"><span>Data Structures & Algorithmic Logic</span><span>85%</span></div>
+                                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-content hidden" id="leadership-tab">
+                            <div class="skills-list">
+                                <div class="skill-bar-item">
+                                    <div class="skill-info"><span>Cross-Functional Collaboration</span><span>95%</span></div>
+                                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 95%"></div></div>
+                                </div>
+                                <div class="skill-bar-item">
+                                    <div class="skill-info"><span>Event Coordination & Operations</span><span>90%</span></div>
+                                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%"></div></div>
+                                </div>
+                                <div class="skill-bar-item">
+                                    <div class="skill-info"><span>Analytical Problem-Solving</span><span>95%</span></div>
+                                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 95%"></div></div>
+                                </div>
+                                <div class="skill-bar-item">
+                                    <div class="skill-info"><span>Time & Sprint Management</span><span>85%</span></div>
+                                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="languages-box">
+                            <h4>Multilingual Communication</h4>
+                            <div class="lang-pills">
+                                <span class="lang-pill">English</span>
+                                <span class="lang-pill">Hindi</span>
+                                <span class="lang-pill">Telugu</span>
+                                <span class="lang-pill">Urdu</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Analyst Sandbox -->
+        <section id="sandbox" class="sandbox-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">The Product Analyst Sandbox</h2>
+                    <p class="section-subtitle">Interactive business simulator. Play with the product metrics below to test ROI, customer volume, and revenue outcomes in real-time.</p>
+                </div>
+
+                <div class="sandbox-grid glass">
+                    <!-- Controls Column -->
+                    <div class="sandbox-controls">
+                        <h3 class="controls-header"><i class="fa-solid fa-sliders"></i> Simulation Inputs</h3>
+                        
+                        <div class="control-group">
+                            <div class="control-label">
+                                <span>Monthly Traffic (Visitors)</span>
+                                <span id="val-traffic" class="control-val">50,000</span>
+                            </div>
+                            <input type="range" id="input-traffic" min="5000" max="500000" step="5000" value="50000">
+                        </div>
+
+                        <div class="control-group">
+                            <div class="control-label">
+                                <span>Conversion Rate</span>
+                                <span id="val-conversion" class="control-val">2.0%</span>
+                            </div>
+                            <input type="range" id="input-conversion" min="0.1" max="10" step="0.1" value="2.0">
+                        </div>
+
+                        <div class="control-group">
+                            <div class="control-label">
+                                <span>Average Order Value (AOV)</span>
+                                <span id="val-aov" class="control-val">$50</span>
+                            </div>
+                            <input type="range" id="input-aov" min="10" max="500" step="5" value="50">
+                        </div>
+
+                        <div class="control-group">
+                            <div class="control-label">
+                                <span>Monthly Ad/Marketing Spend</span>
+                                <span id="val-spend" class="control-val">$10,000</span>
+                            </div>
+                            <input type="range" id="input-spend" min="1000" max="50000" step="1000" value="10000">
+                        </div>
+                    </div>
+
+                    <!-- Outputs Column -->
+                    <div class="sandbox-outputs">
+                        <h3 class="outputs-header"><i class="fa-solid fa-chart-line"></i> Calculated Business KPIs</h3>
+                        
+                        <div class="kpi-grid">
+                            <div class="kpi-card">
+                                <span class="kpi-label">Monthly New Customers</span>
+                                <span id="kpi-customers" class="kpi-val">1,000</span>
+                                <div class="kpi-progress-bar"><div id="bar-customers" class="kpi-progress" style="width: 20%"></div></div>
+                            </div>
+                            <div class="kpi-card">
+                                <span class="kpi-label">Customer Acquisition Cost (CAC)</span>
+                                <span id="kpi-cac" class="kpi-val">$10.00</span>
+                                <div class="kpi-progress-bar"><div id="bar-cac" class="kpi-progress progress-red" style="width: 10%"></div></div>
+                            </div>
+                            <div class="kpi-card">
+                                <span class="kpi-label">Monthly Revenue</span>
+                                <span id="kpi-monthly-rev" class="kpi-val">$50,000</span>
+                                <div class="kpi-progress-bar"><div id="bar-monthly-rev" class="kpi-progress" style="width: 30%"></div></div>
+                            </div>
+                            <div class="kpi-card">
+                                <span class="kpi-label">Projected Annual Run-rate</span>
+                                <span id="kpi-annual-rev" class="kpi-val">$600,000</span>
+                                <div class="kpi-progress-bar"><div id="bar-annual-rev" class="kpi-progress progress-green" style="width: 35%"></div></div>
+                            </div>
+                        </div>
+
+                        <!-- Highlights Banner -->
+                        <div class="roi-banner">
+                            <div class="roi-stat">
+                                <span class="roi-label">Return on Investment (ROI)</span>
+                                <span id="kpi-roi" class="roi-val">400%</span>
+                            </div>
+                            <div class="verdict-box">
+                                <span class="verdict-title"><i class="fa-solid fa-robot"></i> Analyst Verdict:</span>
+                                <p id="verdict-text" class="verdict-desc">Healthy unit economics. Consider increasing traffic channels to scale overall volume.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Cases Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Product Cases</h2>
+                    <p class="section-subtitle">How I utilize algorithmic frameworks and systems design to solve customer and operational bottlenecks.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: Resume Builder -->
+                    <div class="project-card glass">
+                        <div class="project-icon-box"><i class="fa-solid fa-file-invoice"></i></div>
+                        <div class="project-content">
+                            <span class="project-tag">SaaS / UX Strategy</span>
+                            <h3 class="project-name">Resume Builder Platform</h3>
+                            <p class="project-description">
+                                Designed and developed a high-speed resume-building utility to tackle the primary friction point of job seekers: styling and layout configurations.
+                            </p>
+                            <ul class="project-bullets">
+                                <li><i class="fa-solid fa-check"></i> Formulated reactive dynamic states in React for immediate rendering.</li>
+                                <li><i class="fa-solid fa-check"></i> Optimized component lifecycle to prevent visual layout shifts.</li>
+                                <li><i class="fa-solid fa-check"></i> Mapped seamless data persistence mechanisms and export configurations.</li>
+                            </ul>
+                            <div class="project-meta">
+                                <span class="tech-tag">ReactJS</span>
+                                <span class="tech-tag">HTML5/CSS3</span>
+                                <span class="tech-tag">UX Flow</span>
+                            </div>
+                            <a href="https://github.com/GouseShaik7/Resumebuilder" target="_blank" class="project-link">
+                                Inspect Product Code <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Employee Management -->
+                    <div class="project-card glass">
+                        <div class="project-icon-box"><i class="fa-solid fa-users-gear"></i></div>
+                        <div class="project-content">
+                            <span class="project-tag">Operational Optimization</span>
+                            <h3 class="project-name">Relational HRM System</h3>
+                            <p class="project-description">
+                                Optimized internal corporate operations and directories by designing a transactional human resource manager.
+                            </p>
+                            <ul class="project-bullets">
+                                <li><i class="fa-solid fa-check"></i> Engineered stable transactional database designs in SQL.</li>
+                                <li><i class="fa-solid fa-check"></i> Designed backend servlets to manage high-efficiency data requests.</li>
+                                <li><i class="fa-solid fa-check"></i> Managed tomcat deployment pipeline to evaluate request response patterns.</li>
+                            </ul>
+                            <div class="project-meta">
+                                <span class="tech-tag">Java/Servlets</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">Database Schema</span>
+                            </div>
+                            <a href="https://github.com/GouseShaik7/Employee-Data-Management-System" target="_blank" class="project-link">
+                                Inspect Product Code <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Unit Converter -->
+                    <div class="project-card glass">
+                        <div class="project-icon-box"><i class="fa-solid fa-scale-balanced"></i></div>
+                        <div class="project-content">
+                            <span class="project-tag">System Precision</span>
+                            <h3 class="project-name">Algorithmic Conversion Engine</h3>
+                            <p class="project-description">
+                                Created a precision utility engineered for multi-dimensional scientific conversions across length, area, and volume matrices.
+                            </p>
+                            <ul class="project-bullets">
+                                <li><i class="fa-solid fa-check"></i> Analyzed unit relationship requirements to build decoupled logic classes.</li>
+                                <li><i class="fa-solid fa-check"></i> Focused on absolute algorithmic precision, avoiding conversion drift.</li>
+                                <li><i class="fa-solid fa-check"></i> Engineered high-performance object classes to ensure zero runtime drag.</li>
+                            </ul>
+                            <div class="project-meta">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">System Logic</span>
+                                <span class="tech-tag">Data Models</span>
+                            </div>
+                            <a href="https://github.com/GouseShaik7/Unit-converter" target="_blank" class="project-link">
+                                Inspect Product Code <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career & Academic Timeline -->
+        <section id="timeline" class="timeline-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Academic & Technical Foundation</h2>
+                    <p class="section-subtitle">How my academic trajectory shaped my analytical approach.</p>
+                </div>
+
+                <div class="timeline">
+                    <!-- B.Tech -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <span class="timeline-date"><i class="fa-solid fa-calendar-days"></i> 2020 - 2024</span>
+                            <h3 class="timeline-degree">Bachelor of Technology (B.Tech)</h3>
+                            <h4 class="timeline-school">Rajeev Gandhi Memorial College of Engineering and Technology</h4>
+                            <p class="timeline-desc">
+                                Specialized in Software Engineering. Developed extensive skill in Object-Oriented Programming, Relational Database Architectures, Systems Design, and Algorithms. Served as key student lead for tech organization bodies.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Class 11-12 -->
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <span class="timeline-date"><i class="fa-solid fa-calendar-days"></i> 2018 - 2020</span>
+                            <h3 class="timeline-degree">Class 11 & 12 (MPC)</h3>
+                            <h4 class="timeline-school">Nucleus Junior College</h4>
+                            <p class="timeline-desc">
+                                Focused on Mathematics, Physics, and Chemistry. Established critical analytical, statistical, and quantitative logic baselines essential for data modeling and product analytics.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Class 10 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <span class="timeline-date"><i class="fa-solid fa-calendar-days"></i> 2017 - 2018</span>
+                            <h3 class="timeline-degree">Class 10</h3>
+                            <h4 class="timeline-school">Ravindra Bharathi High School</h4>
+                            <p class="timeline-desc">
+                                General Secondary Education. Developed initial creative interests in mathematical computation and organizational leadership activities.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Extracurriculars -->
+        <section id="achievements" class="achievements-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Leadership & Notable Outcomes</h2>
+                    <p class="section-subtitle">Real-world outcomes demonstrating organizational, technical, and analytical leadership.</p>
+                </div>
+
+                <div class="achievements-grid">
+                    <!-- Achievement 1 -->
+                    <div class="achievement-card glass">
+                        <div class="achievement-icon">🏆</div>
+                        <div class="achievement-body">
+                            <span class="achievement-badge-date">2023</span>
+                            <h3>3rd Place in Model-Making Competition</h3>
+                            <p>Secured top-three placement out of dozens of college projects. Demonstrated hands-on engineering, creative problem solving, and clear conceptual articulation under judge review.</p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement 2 -->
+                    <div class="achievement-card glass">
+                        <div class="achievement-icon">🎟️</div>
+                        <div class="achievement-body">
+                            <span class="achievement-badge-date">2023</span>
+                            <h3>Lead Event Organizer: TRACE-2K23 (RIPPLE)</h3>
+                            <p>Orchestrated the technical college symposium TRACE-2K23. Coordinated schedules, resolved cross-functional team blockers, managed event budgets, and designed layout logistics, developing strong PM skills.</p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement 3 -->
+                    <div class="achievement-card glass">
+                        <div class="achievement-icon">🎯</div>
+                        <div class="achievement-body">
+                            <span class="achievement-badge-date">2023</span>
+                            <h3>BYTS 24-Hour Hackathon Competitor</h3>
+                            <p>Participated in high-intensity sprint design. Mapped product requirements, prioritized feature pipelines, and built functional mockups under intense 24-hour time constraints.</p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement 4 -->
+                    <div class="achievement-card glass">
+                        <div class="achievement-icon">🎯</div>
+                        <div class="achievement-body">
+                            <span class="achievement-badge-date">2022</span>
+                            <h3>Smart India Hackathon Competitor</h3>
+                            <p>Competed at the national level. Refined user personas, analyzed structural system workflows, and delivered technical pitches to address real-world community issues with product prototypes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hobbies & Personal Interests -->
+        <section id="hobbies" class="hobbies-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Beyond the Spreadsheets</h2>
+                    <p class="section-subtitle">A glimpse into how I maintain work-life harmony and mental sharpness.</p>
+                </div>
+
+                <div class="hobbies-grid">
+                    <div class="hobby-card glass">
+                        <div class="hobby-icon-box"><i class="fa-solid fa-plane-departure"></i></div>
+                        <div class="hobby-content">
+                            <h3>Quarterly Excursions & Travel</h3>
+                            <p>
+                                I prioritize traveling with my family every quarter. These brief 2 to 3-day trips are a perfect blending of meticulous itinerary planning, situational decision-making, and structural organization—skills that directly flow back into my analyst workflow.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="hobby-card glass">
+                        <div class="hobby-icon-box"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="hobby-content">
+                            <h3>Structured Philosophical Reading</h3>
+                            <p>
+                                Setting aside dedicated weekly time to read holy texts centers my thinking. It helps me cultivate critical principles of empathy, ethical decision-making, long-range perspectives, and steady composure when steering highly complex projects.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Let's Connect</h2>
+                    <p class="section-subtitle">Interested in discussing product metrics, technical specifications, or collaboration opportunities? Get in touch!</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3 class="contact-info-title">Let's build something remarkable.</h3>
+                        <p class="contact-info-desc">
+                            I am always excited to talk with fellow product managers, business analysts, engineers, and growth strategists who want to ship products that make a difference.
+                        </p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <span>Available Remote & Relocation</span>
+                            </div>
+                        </div>
+
+                        <div class="social-links-box">
+                            <h4>Find me on social media</h4>
+                            <div class="social-buttons">
+                                <a href="https://www.linkedin.com/in/mohammedgouseshaik" target="_blank" class="social-btn linkedin" aria-label="LinkedIn Profile">
+                                    <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+                                </a>
+                                <a href="https://x.com/GouseMohammedS1?t=PJWoFQ0Y-_ypOOGplhgH5g&s=08" target="_blank" class="social-btn twitter" aria-label="Twitter X Profile">
+                                    <i class="fa-brands fa-x-twitter"></i> Twitter
+                                </a>
+                                <a href="https://www.instagram.com/waseem1211_/" target="_blank" class="social-btn instagram" aria-label="Instagram Profile">
+                                    <i class="fa-brands fa-instagram"></i> Instagram
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container glass">
+                        <form action="send_email.php" method="POST" id="contactForm" class="contact-form" data-netlify="true" name="contact">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-name">Name</label>
+                                    <input type="text" id="form-name" name="name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Email</label>
+                                    <input type="email" id="form-email" name="email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" name="subject" placeholder="Collaboration / Job Opportunity" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" name="message" placeholder="Hi Mohammed, I'd love to chat about..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary form-submit-btn">
+                                Send Message <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                            <div id="form-status" class="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 Mohammed Gouse Shaik. All rights reserved.</p>
+            <p class="footer-tagline">Engineered for strategy, optimized for execution.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
